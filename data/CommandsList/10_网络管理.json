@@ -1,0 +1,327 @@
+{
+    "test_msgs": [
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询域识别及短地址配置"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/4/0",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置域识别及短地址配置"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/4/0",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=域配置'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询节点当前的角色信息"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/4/1",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置节点的角色"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/4/1",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=节点角色'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询节点路由模式"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/4/2",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置节点路由模式"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/4/2",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=路由模式'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "重建路由"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/4/3",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询当前主节点重建路由状态"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/4/4",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "读取路由表"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/4/5",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询节点路由"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/4/6",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=MAC地址'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置节点路由"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/4/6",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=节点路由信息'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询心跳参数"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/4/7",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置心跳参数"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/4/7",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=心跳信息'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "获取心跳信息"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/4/8",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询网络竞争延时"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/4/9",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置网络竞争延时"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/4/9",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=网络竞争延时'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "指定节点离网"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/4/10",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=MAC地址'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        }
+    ]
+}

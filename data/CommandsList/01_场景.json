@@ -1,0 +1,80 @@
+{
+    "test_msgs": [
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "加入场景"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/s/_join",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "退出场景"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/s/_quit",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\灯驱\\普通照明.template?name=场景号'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "场景列表"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/s/_list",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "删除场景号"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/s/_del",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\灯驱\\普通照明.template?name=场景号'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        }
+    ]
+}

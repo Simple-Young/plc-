@@ -1,0 +1,1400 @@
+{
+    "templates": [
+        {
+            "name": "控件属性",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 0,
+                "flag": [
+                    {
+                        "name": "b1",
+                        "tip": "键1的状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "b2",
+                        "tip": "键2的状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "b3",
+                        "tip": "键3的状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "b4",
+                        "tip": "键4的状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "b5",
+                        "tip": "键5的状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "b6",
+                        "tip": "键6的状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "b7",
+                        "tip": "键7的状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "b8",
+                        "tip": "键8的状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": [
+                    {
+                        "flagName": "b1",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "场景按键类",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "渐变类（如旋钮、滑条）",
+                                        "userData": "2"
+                                    },
+                                    {
+                                        "text": "拨码类",
+                                        "userData": "3"
+                                    },
+                                    {
+                                        "text": "继电器类",
+                                        "userData": "4"
+                                    },
+                                    {
+                                        "text": "电池电量",
+                                        "userData": "5"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "b2",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "场景按键类",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "渐变类（如旋钮、滑条）",
+                                        "userData": "2"
+                                    },
+                                    {
+                                        "text": "拨码类",
+                                        "userData": "3"
+                                    },
+                                    {
+                                        "text": "继电器类",
+                                        "userData": "4"
+                                    },
+                                    {
+                                        "text": "电池电量",
+                                        "userData": "5"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "b3",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "场景按键类",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "渐变类（如旋钮、滑条）",
+                                        "userData": "2"
+                                    },
+                                    {
+                                        "text": "拨码类",
+                                        "userData": "3"
+                                    },
+                                    {
+                                        "text": "继电器类",
+                                        "userData": "4"
+                                    },
+                                    {
+                                        "text": "电池电量",
+                                        "userData": "5"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "b4",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "场景按键类",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "渐变类（如旋钮、滑条）",
+                                        "userData": "2"
+                                    },
+                                    {
+                                        "text": "拨码类",
+                                        "userData": "3"
+                                    },
+                                    {
+                                        "text": "继电器类",
+                                        "userData": "4"
+                                    },
+                                    {
+                                        "text": "电池电量",
+                                        "userData": "5"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "b5",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "场景按键类",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "渐变类（如旋钮、滑条）",
+                                        "userData": "2"
+                                    },
+                                    {
+                                        "text": "拨码类",
+                                        "userData": "3"
+                                    },
+                                    {
+                                        "text": "继电器类",
+                                        "userData": "4"
+                                    },
+                                    {
+                                        "text": "电池电量",
+                                        "userData": "5"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "b6",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "场景按键类",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "渐变类（如旋钮、滑条）",
+                                        "userData": "2"
+                                    },
+                                    {
+                                        "text": "拨码类",
+                                        "userData": "3"
+                                    },
+                                    {
+                                        "text": "继电器类",
+                                        "userData": "4"
+                                    },
+                                    {
+                                        "text": "电池电量",
+                                        "userData": "5"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "b7",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "场景按键类",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "渐变类（如旋钮、滑条）",
+                                        "userData": "2"
+                                    },
+                                    {
+                                        "text": "拨码类",
+                                        "userData": "3"
+                                    },
+                                    {
+                                        "text": "继电器类",
+                                        "userData": "4"
+                                    },
+                                    {
+                                        "text": "电池电量",
+                                        "userData": "5"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "b8",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "场景按键类",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "渐变类（如旋钮、滑条）",
+                                        "userData": "2"
+                                    },
+                                    {
+                                        "text": "拨码类",
+                                        "userData": "3"
+                                    },
+                                    {
+                                        "text": "继电器类",
+                                        "userData": "4"
+                                    },
+                                    {
+                                        "text": "电池电量",
+                                        "userData": "5"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "name": "按键灯使能",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 1,
+                "flag": [
+                    {
+                        "name": "L1",
+                        "tip": "按键1的按键灯使能状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "L2",
+                        "tip": "按键2的按键灯使能状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "L3",
+                        "tip": "按键3的按键灯使能状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "L4",
+                        "tip": "按键4的按键灯使能状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "L5",
+                        "tip": "按键5的按键灯使能状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "L6",
+                        "tip": "按键6的按键灯使能状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "L7",
+                        "tip": "按键7的按键灯使能状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "L8",
+                        "tip": "按键8的按键灯使能状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": [
+                    {
+                        "flagName": "L1",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "失能",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "使能",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "L2",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "失能",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "使能",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "L3",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "失能",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "使能",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "L4",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "失能",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "使能",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "L5",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "失能",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "使能",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "L6",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "失能",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "使能",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "L7",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "失能",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "使能",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "L8",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "失能",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "使能",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "name": "继电器上电状态",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 4,
+                "flag": [
+                    {
+                        "name": "s1",
+                        "tip": "继电器1的上电状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "s2",
+                        "tip": "继电器2的上电状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "s3",
+                        "tip": "继电器3的上电状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "s4",
+                        "tip": "继电器4的上电状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "s5",
+                        "tip": "继电器5的上电状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "s6",
+                        "tip": "继电器6的上电状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "s7",
+                        "tip": "继电器7的上电状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "s8",
+                        "tip": "继电器8的上电状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": [
+                    {
+                        "flagName": "s1",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "上电后继电器断开",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "上电后继电器闭合",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "上电后继电器恢复断电之前的状态",
+                                        "userData": "2"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "s2",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "上电后继电器断开",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "上电后继电器闭合",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "上电后继电器恢复断电之前的状态",
+                                        "userData": "2"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "s3",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "上电后继电器断开",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "上电后继电器闭合",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "上电后继电器恢复断电之前的状态",
+                                        "userData": "2"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "s4",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "上电后继电器断开",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "上电后继电器闭合",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "上电后继电器恢复断电之前的状态",
+                                        "userData": "2"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "s5",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "上电后继电器断开",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "上电后继电器闭合",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "上电后继电器恢复断电之前的状态",
+                                        "userData": "2"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "s6",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "上电后继电器断开",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "上电后继电器闭合",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "上电后继电器恢复断电之前的状态",
+                                        "userData": "2"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "s7",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "上电后继电器断开",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "上电后继电器闭合",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "上电后继电器恢复断电之前的状态",
+                                        "userData": "2"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "s8",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "上电后继电器断开",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "上电后继电器闭合",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "上电后继电器恢复断电之前的状态",
+                                        "userData": "2"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "name": "电池电量状态",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 5,
+                "flag": [
+                    {
+                        "name": "pow",
+                        "tip": "电池电量百分比",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": [
+                    {
+                        "flagName": "pow",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "电池电量百分比",
+                                    "tip": "有效值：0-100",
+                                    "range": "[0,100]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "name": "场景联动属性",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 6,
+                "flag": [
+                    {
+                        "name": "delay",
+                        "tip": "延迟执行属性",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "night",
+                        "tip": "夜灯联动属性",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": [
+                    {
+                        "flagName": "night",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 5,
+                                "lenUnit": 1,
+                                "panelType": 2,
+                                "panelContainer": [
+                                    {
+                                        "name": "enable_flag",
+                                        "label": "属性使能标志",
+                                        "type": 0,
+                                        "len": 1,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 0,
+                                        "panelCombo": [
+                                            {
+                                                "text": "不使能",
+                                                "userData": "0"
+                                            },
+                                            {
+                                                "text": "使能",
+                                                "userData": "1"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "scene_number_on",
+                                        "label": "触发场景号",
+                                        "type": 0,
+                                        "len": 2,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "触发场景号",
+                                            "tip": "触发夜灯属性的场景号",
+                                            "range": "[0,65535]",
+                                            "defaultValue": "0"
+                                        }
+                                    },
+                                    {
+                                        "name": "scene_number_off",
+                                        "label": "退出场景号",
+                                        "type": 0,
+                                        "len": 2,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "退出场景号",
+                                            "tip": "退出夜灯属性的场景号",
+                                            "range": "[0,65535]",
+                                            "defaultValue": "0"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "delay",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 5,
+                                "lenUnit": 1,
+                                "panelType": 2,
+                                "panelContainer": [
+                                    {
+                                        "name": "enable_flag",
+                                        "label": "属性使能标志",
+                                        "type": 0,
+                                        "len": 1,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 0,
+                                        "panelCombo": [
+                                            {
+                                                "text": "不使能",
+                                                "userData": "0"
+                                            },
+                                            {
+                                                "text": "使能",
+                                                "userData": "1"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "scene_number",
+                                        "label": "场景号",
+                                        "type": 0,
+                                        "len": 2,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "场景号",
+                                            "tip": "延迟执行绑定的场景号",
+                                            "range": "[0,65535]",
+                                            "defaultValue": "0"
+                                        }
+                                    },
+                                    {
+                                        "name": "delay_execution_time",
+                                        "label": "延迟执行的时间",
+                                        "type": 0,
+                                        "len": 2,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "延迟执行的时间",
+                                            "tip": "延迟执行的时间（单位：s，小端序）",
+                                            "range": "[0,65535]",
+                                            "defaultValue": "0"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

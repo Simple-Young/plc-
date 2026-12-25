@@ -1,0 +1,184 @@
+{
+    "templates": [
+        {
+            "name": "特殊模式控制",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 3,
+                "flag": [
+                    {
+                        "name": "color",
+                        "tip": "彩光模式",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "wht",
+                        "tip": "白光模式",
+                        "value": {
+                            "type": 1,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "scn",
+                        "tip": "场景模式",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "music",
+                        "tip": "音乐模式",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": [
+                    {
+                        "flagName": "color",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "关闭",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "打开",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "wht",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "关闭",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "打开",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "scn",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "关闭",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "打开",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "music",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "关闭",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "打开",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

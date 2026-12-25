@@ -1,0 +1,2520 @@
+{
+    "templates": [
+        {
+            "name": "状态控制LT",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 1,
+                "flag": [
+                    {
+                        "name": "p",
+                        "tip": "是否渐变",
+                        "value": {
+                            "type": 0,
+                            "len": 2,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不渐变",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "渐变，默认",
+                                    "userData": "1"
+                                },
+                                {
+                                    "text": "渐变，时间",
+                                    "userData": "2"
+                                },
+                                {
+                                    "text": "跳变",
+                                    "userData": "3"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "L",
+                        "tip": "亮度",
+                        "value": {
+                            "type": 1,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "T",
+                        "tip": "色温",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "R",
+                        "tip": "RGB的R值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "G",
+                        "tip": "RGB的G值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "B",
+                        "tip": "RGB的B值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "C",
+                        "tip": "RGBCW的C值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "W",
+                        "tip": "RGBCW的W值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "M",
+                        "tip": "断电记忆",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "K",
+                        "tip": "维持时间",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Ti",
+                        "tip": "延迟功能",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "SQ",
+                        "tip": "实时广播场景控制的顺序执行间隔时间",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": [
+                    {
+                        "flagName": "p",
+                        "flagValue": "2",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "渐变时间",
+                                    "tip": "单位100ms",
+                                    "range": "[0,127]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "L",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 1,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "亮度值",
+                                    "tip": "百分比值",
+                                    "range": "[0,100]",
+                                    "defaultValue": "0"
+                                }
+                            },
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "亮度值",
+                                    "tip": "数值",
+                                    "range": "[0,32767]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "T",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "色温值",
+                                    "tip": "取值范围2700-6500",
+                                    "range": "[2700,6500]",
+                                    "defaultValue": "2700"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "M",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "不需要记忆",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "需要记忆",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "K",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "维持时间",
+                                    "tip": "单位s，维持K秒之后恢复上一个状态",
+                                    "range": "[1,3267]",
+                                    "defaultValue": "1"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "Ti",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 3,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "延迟功能",
+                                    "tip": "单位s，维持K秒之后恢复上一个状态单位s，经过Ti秒后执行此帧数据，若Ti为0则表示停止上一次定时任务",
+                                    "range": "[0,8388607]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "SQ",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 3,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "执行间隔时间",
+                                    "tip": "单位ms。在实时广播控制服务下，按照地址列表的顺序乘以时间间隔N来进入指定的状态（亮度、色温等），若为0",
+                                    "range": "[0,8388607]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "name": "状态控制RGBCW",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 1,
+                "flag": [
+                    {
+                        "name": "p",
+                        "tip": "是否渐变",
+                        "value": {
+                            "type": 0,
+                            "len": 2,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不渐变",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "渐变，默认",
+                                    "userData": "1"
+                                },
+                                {
+                                    "text": "渐变，时间",
+                                    "userData": "2"
+                                },
+                                {
+                                    "text": "跳变",
+                                    "userData": "3"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "L",
+                        "tip": "亮度",
+                        "value": {
+                            "type": 1,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "T",
+                        "tip": "色温",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "R",
+                        "tip": "RGB的R值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "G",
+                        "tip": "RGB的G值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "B",
+                        "tip": "RGB的B值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "C",
+                        "tip": "RGBCW的C值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "W",
+                        "tip": "RGBCW的W值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "M",
+                        "tip": "断电记忆",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "K",
+                        "tip": "维持时间",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Ti",
+                        "tip": "延迟功能",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "SQ",
+                        "tip": "实时广播场景控制的顺序执行间隔时间",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": [
+                    {
+                        "flagName": "p",
+                        "flagValue": "2",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "渐变时间",
+                                    "tip": "单位100ms",
+                                    "range": "[0,127]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "L",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 1,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "亮度值",
+                                    "tip": "百分比值",
+                                    "range": "[0,100]",
+                                    "defaultValue": "0"
+                                }
+                            },
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "亮度值",
+                                    "tip": "数值",
+                                    "range": "[0,32767]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "R",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 1,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "RGB-R",
+                                    "tip": "百分比值",
+                                    "range": "[0,100]",
+                                    "defaultValue": "0"
+                                }
+                            },
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "RGB-R",
+                                    "tip": "数值",
+                                    "range": "[0,255]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "G",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 1,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "RGB-G",
+                                    "tip": "百分比值",
+                                    "range": "[0,100]",
+                                    "defaultValue": "0"
+                                }
+                            },
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "RGB-G",
+                                    "tip": "数值",
+                                    "range": "[0,255]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "B",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 1,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "RGB-B",
+                                    "tip": "百分比值",
+                                    "range": "[0,100]",
+                                    "defaultValue": "0"
+                                }
+                            },
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "RGB-B",
+                                    "tip": "数值",
+                                    "range": "[0,255]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "C",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 1,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "RGBCW-C",
+                                    "tip": "百分比值",
+                                    "range": "[0,100]",
+                                    "defaultValue": "0"
+                                }
+                            },
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "RGBCW-C",
+                                    "tip": "数值",
+                                    "range": "[0,255]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "W",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 1,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "RGBCW-W",
+                                    "tip": "百分比值",
+                                    "range": "[0,100]",
+                                    "defaultValue": "0"
+                                }
+                            },
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "RGBCW-W",
+                                    "tip": "数值",
+                                    "range": "[0,255]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "M",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "不需要记忆",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "需要记忆",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "K",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "维持时间",
+                                    "tip": "单位s，维持K秒之后恢复上一个状态",
+                                    "range": "[1,3267]",
+                                    "defaultValue": "1"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "Ti",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 3,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "延迟功能",
+                                    "tip": "单位s，维持K秒之后恢复上一个状态单位s，经过Ti秒后执行此帧数据，若Ti为0则表示停止上一次定时任务",
+                                    "range": "[0,8388607]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "SQ",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 3,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "执行间隔时间",
+                                    "tip": "单位ms。在实时广播控制服务下，按照地址列表的顺序乘以时间间隔N来进入指定的状态（亮度、色温等），若为0",
+                                    "range": "[0,8388607]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "name": "保存照明状态",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 2,
+                "flag": [
+                    {
+                        "name": "OnOff",
+                        "tip": "开关状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Ls",
+                        "tip": "保存的亮度值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Ts",
+                        "tip": "保存的色温值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Rs",
+                        "tip": "保存的红色值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Gs",
+                        "tip": "保存的绿色值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Bs",
+                        "tip": "保存的蓝色值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Cs",
+                        "tip": "保存的冷白色值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Ws",
+                        "tip": "保存的暖白色值",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": [
+                    {
+                        "flagName": "OnOff",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 2,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "开关状态",
+                                    "tip": "16进制",
+                                    "range": "[0,65535]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "Ls",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "保存的亮度值",
+                                    "tip": "绝对值格式",
+                                    "range": "[0,65535]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "Ts",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "保存的色温值",
+                                    "tip": "绝对值格式",
+                                    "range": "[0,65535]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "Rs",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "保存的红色值",
+                                    "tip": "绝对值格式",
+                                    "range": "[0,65535]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "Gs",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "保存的绿色值",
+                                    "tip": "绝对值格式",
+                                    "range": "[0,65535]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "Bs",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "保存的蓝色值",
+                                    "tip": "绝对值格式",
+                                    "range": "[0,65535]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "Cs",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "保存的冷白色值",
+                                    "tip": "绝对值格式",
+                                    "range": "[0,65535]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "Ws",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "保存的暖白色值",
+                                    "tip": "绝对值格式",
+                                    "range": "[0,65535]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "name": "基本属性",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 1,
+                "flag": [
+                    {
+                        "name": "mod",
+                        "tip": "工作模式",
+                        "value": {
+                            "type": 1,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Lmin",
+                        "tip": "点亮灯的最低PWM占空比",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "frq",
+                        "tip": "调光频率类型",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "t",
+                        "tip": "默认渐变时间",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Ctpy",
+                        "tip": "调光曲线类型",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "cur",
+                        "tip": "调光曲线值列表",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": [
+                    {
+                        "flagName": "mod",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "渐变时间",
+                                    "tip": "单位100ms",
+                                    "range": "[0,127]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "Lmin",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "PWM占空比",
+                                    "tip": "点亮灯的最低PWM占空比,有效值为（0-10000）",
+                                    "range": "[0,10000]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "t",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "渐变时间",
+                                    "tip": "默认渐变时间,单位：ms",
+                                    "range": "[0,3000]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "Ctpy",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "线性",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "指数曲线",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "用户自定义曲线",
+                                        "userData": "2"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "frq",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 5,
+                                "lenUnit": 1,
+                                "panelType": 2,
+                                "panelContainer": [
+                                    {
+                                        "name": "road_1",
+                                        "label": "1路调光频率",
+                                        "type": 0,
+                                        "len": 1,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 0,
+                                        "panelCombo": [
+                                            {
+                                                "text": "100Hz",
+                                                "userData": "0"
+                                            },
+                                            {
+                                                "text": "200Hz",
+                                                "userData": "1"
+                                            },
+                                            {
+                                                "text": "1KHz",
+                                                "userData": "2"
+                                            },
+                                            {
+                                                "text": "2KHz",
+                                                "userData": "3"
+                                            },
+                                            {
+                                                "text": "4KHz",
+                                                "userData": "4"
+                                            },
+                                            {
+                                                "text": "5KHz",
+                                                "userData": "5"
+                                            },
+                                            {
+                                                "text": "8KHz",
+                                                "userData": "6"
+                                            },
+                                            {
+                                                "text": "10KHz",
+                                                "userData": "7"
+                                            },
+                                            {
+                                                "text": "12.5KHz",
+                                                "userData": "8"
+                                            },
+                                            {
+                                                "text": "16KHz",
+                                                "userData": "9"
+                                            },
+                                            {
+                                                "text": "20KHz",
+                                                "userData": "10"
+                                            },
+                                            {
+                                                "text": "25KHz",
+                                                "userData": "11"
+                                            },
+                                            {
+                                                "text": "32KHz",
+                                                "userData": "12"
+                                            },
+                                            {
+                                                "text": "40KHz",
+                                                "userData": "13"
+                                            },
+                                            {
+                                                "text": "50KHz",
+                                                "userData": "14"
+                                            },
+                                            {
+                                                "text": "100KHz",
+                                                "userData": "15"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "road_2",
+                                        "label": "2路调光频率",
+                                        "type": 0,
+                                        "len": 1,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 0,
+                                        "panelCombo": [
+                                            {
+                                                "text": "100Hz",
+                                                "userData": "0"
+                                            },
+                                            {
+                                                "text": "200Hz",
+                                                "userData": "1"
+                                            },
+                                            {
+                                                "text": "1KHz",
+                                                "userData": "2"
+                                            },
+                                            {
+                                                "text": "2KHz",
+                                                "userData": "3"
+                                            },
+                                            {
+                                                "text": "4KHz",
+                                                "userData": "4"
+                                            },
+                                            {
+                                                "text": "5KHz",
+                                                "userData": "5"
+                                            },
+                                            {
+                                                "text": "8KHz",
+                                                "userData": "6"
+                                            },
+                                            {
+                                                "text": "10KHz",
+                                                "userData": "7"
+                                            },
+                                            {
+                                                "text": "12.5KHz",
+                                                "userData": "8"
+                                            },
+                                            {
+                                                "text": "16KHz",
+                                                "userData": "9"
+                                            },
+                                            {
+                                                "text": "20KHz",
+                                                "userData": "10"
+                                            },
+                                            {
+                                                "text": "25KHz",
+                                                "userData": "11"
+                                            },
+                                            {
+                                                "text": "32KHz",
+                                                "userData": "12"
+                                            },
+                                            {
+                                                "text": "40KHz",
+                                                "userData": "13"
+                                            },
+                                            {
+                                                "text": "50KHz",
+                                                "userData": "14"
+                                            },
+                                            {
+                                                "text": "100KHz",
+                                                "userData": "15"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "road_3",
+                                        "label": "3路调光频率",
+                                        "type": 0,
+                                        "len": 1,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 0,
+                                        "panelCombo": [
+                                            {
+                                                "text": "100Hz",
+                                                "userData": "0"
+                                            },
+                                            {
+                                                "text": "200Hz",
+                                                "userData": "1"
+                                            },
+                                            {
+                                                "text": "1KHz",
+                                                "userData": "2"
+                                            },
+                                            {
+                                                "text": "2KHz",
+                                                "userData": "3"
+                                            },
+                                            {
+                                                "text": "4KHz",
+                                                "userData": "4"
+                                            },
+                                            {
+                                                "text": "5KHz",
+                                                "userData": "5"
+                                            },
+                                            {
+                                                "text": "8KHz",
+                                                "userData": "6"
+                                            },
+                                            {
+                                                "text": "10KHz",
+                                                "userData": "7"
+                                            },
+                                            {
+                                                "text": "12.5KHz",
+                                                "userData": "8"
+                                            },
+                                            {
+                                                "text": "16KHz",
+                                                "userData": "9"
+                                            },
+                                            {
+                                                "text": "20KHz",
+                                                "userData": "10"
+                                            },
+                                            {
+                                                "text": "25KHz",
+                                                "userData": "11"
+                                            },
+                                            {
+                                                "text": "32KHz",
+                                                "userData": "12"
+                                            },
+                                            {
+                                                "text": "40KHz",
+                                                "userData": "13"
+                                            },
+                                            {
+                                                "text": "50KHz",
+                                                "userData": "14"
+                                            },
+                                            {
+                                                "text": "100KHz",
+                                                "userData": "15"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "road_4",
+                                        "label": "4路调光频率",
+                                        "type": 0,
+                                        "len": 1,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 0,
+                                        "panelCombo": [
+                                            {
+                                                "text": "100Hz",
+                                                "userData": "0"
+                                            },
+                                            {
+                                                "text": "200Hz",
+                                                "userData": "1"
+                                            },
+                                            {
+                                                "text": "1KHz",
+                                                "userData": "2"
+                                            },
+                                            {
+                                                "text": "2KHz",
+                                                "userData": "3"
+                                            },
+                                            {
+                                                "text": "4KHz",
+                                                "userData": "4"
+                                            },
+                                            {
+                                                "text": "5KHz",
+                                                "userData": "5"
+                                            },
+                                            {
+                                                "text": "8KHz",
+                                                "userData": "6"
+                                            },
+                                            {
+                                                "text": "10KHz",
+                                                "userData": "7"
+                                            },
+                                            {
+                                                "text": "12.5KHz",
+                                                "userData": "8"
+                                            },
+                                            {
+                                                "text": "16KHz",
+                                                "userData": "9"
+                                            },
+                                            {
+                                                "text": "20KHz",
+                                                "userData": "10"
+                                            },
+                                            {
+                                                "text": "25KHz",
+                                                "userData": "11"
+                                            },
+                                            {
+                                                "text": "32KHz",
+                                                "userData": "12"
+                                            },
+                                            {
+                                                "text": "40KHz",
+                                                "userData": "13"
+                                            },
+                                            {
+                                                "text": "50KHz",
+                                                "userData": "14"
+                                            },
+                                            {
+                                                "text": "100KHz",
+                                                "userData": "15"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "road_5",
+                                        "label": "5路调光频率",
+                                        "type": 0,
+                                        "len": 1,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 0,
+                                        "panelCombo": [
+                                            {
+                                                "text": "100Hz",
+                                                "userData": "0"
+                                            },
+                                            {
+                                                "text": "200Hz",
+                                                "userData": "1"
+                                            },
+                                            {
+                                                "text": "1KHz",
+                                                "userData": "2"
+                                            },
+                                            {
+                                                "text": "2KHz",
+                                                "userData": "3"
+                                            },
+                                            {
+                                                "text": "4KHz",
+                                                "userData": "4"
+                                            },
+                                            {
+                                                "text": "5KHz",
+                                                "userData": "5"
+                                            },
+                                            {
+                                                "text": "8KHz",
+                                                "userData": "6"
+                                            },
+                                            {
+                                                "text": "10KHz",
+                                                "userData": "7"
+                                            },
+                                            {
+                                                "text": "12.5KHz",
+                                                "userData": "8"
+                                            },
+                                            {
+                                                "text": "16KHz",
+                                                "userData": "9"
+                                            },
+                                            {
+                                                "text": "20KHz",
+                                                "userData": "10"
+                                            },
+                                            {
+                                                "text": "25KHz",
+                                                "userData": "11"
+                                            },
+                                            {
+                                                "text": "32KHz",
+                                                "userData": "12"
+                                            },
+                                            {
+                                                "text": "40KHz",
+                                                "userData": "13"
+                                            },
+                                            {
+                                                "text": "50KHz",
+                                                "userData": "14"
+                                            },
+                                            {
+                                                "text": "100KHz",
+                                                "userData": "15"
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "cur",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 0,
+                                "lenUnit": 1,
+                                "panelType": 2,
+                                "panelContainer": [
+                                    {
+                                        "name": "set_cur_total_point_num",
+                                        "label": "设置总点数",
+                                        "type": 0,
+                                        "len": 2,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "点数",
+                                            "tip": "设置调光曲线值列表的总点数",
+                                            "range": "[0,65535]",
+                                            "defaultValue": "0"
+                                        }
+                                    },
+                                    {
+                                        "name": "cur_total_point_start",
+                                        "label": "起始点序号",
+                                        "type": 0,
+                                        "len": 2,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "序号",
+                                            "tip": "本帧调光曲线列表的起始点序号",
+                                            "range": "[0,65535]",
+                                            "defaultValue": "0"
+                                        }
+                                    },
+                                    {
+                                        "name": "cur_total_point_num",
+                                        "label": "总点数",
+                                        "type": 0,
+                                        "len": 2,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "点数",
+                                            "tip": "本帧调光曲线列表的总点数m",
+                                            "range": "[0,65535]",
+                                            "defaultValue": "0"
+                                        }
+                                    },
+                                    {
+                                        "name": "cur_total_point",
+                                        "label": "调光值",
+                                        "type": 0,
+                                        "len": 2,
+                                        "LenUnit": 1,
+                                        "endian": 1,
+                                        "panelType": 3,
+                                        "panelDynamics": {
+                                            "name": "cur_value",
+                                            "label": "调光值",
+                                            "type": 0,
+                                            "LenUnit": 1,
+                                            "len": 1,
+                                            "endian": 0,
+                                            "panelType": 1,
+                                            "panelEdit": {
+                                                "label": "调光值",
+                                                "tip": "调光值的有效范围为（0-10000），对应调光PWM的占空比为（0-100.00%）",
+                                                "range": "[0,10000]",
+                                                "defaultValue": "0"
+                                            }
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "name": "上下电状态属性",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 1,
+                "flag": [
+                    {
+                        "name": "D",
+                        "tip": "停电勿扰使能",
+                        "value": {
+                            "type": 1,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "to",
+                        "tip": "开灯渐变时间",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "tc",
+                        "tip": "关断渐变时间",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "stOn",
+                        "tip": "默认上电状态",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": [
+                    {
+                        "flagName": "D",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "开启",
+                                        "userData": "1"
+                                    },
+                                    {
+                                        "text": "关闭",
+                                        "userData": "0"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "to",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "开灯渐变时间",
+                                    "tip": "电点亮灯驱或者打开指令点亮灯驱的调光渐变时间，单位：100ms",
+                                    "range": "[0,65535]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "tc",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "关断渐变时间",
+                                    "tip": "指令关闭灯驱的调光渐变时间，单位：100ms",
+                                    "range": "[0,65535]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "stOn",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 15,
+                                "lenUnit": 1,
+                                "panelType": 2,
+                                "panelContainer": [
+                                    {
+                                        "name": "模式类型",
+                                        "label": "模式类型",
+                                        "type": 0,
+                                        "len": 1,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 0,
+                                        "panelCombo": [
+                                            {
+                                                "text": "默认上电状态",
+                                                "userData": "0"
+                                            },
+                                            {
+                                                "text": "上一次保存的状态",
+                                                "userData": "1"
+                                            },
+                                            {
+                                                "text": "用户自定义的状态",
+                                                "userData": "2"
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "name": "亮度值",
+                                        "label": "亮度值",
+                                        "type": 0,
+                                        "len": 2,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "亮度值",
+                                            "tip": "有效值0-10000，代表0至100.00%",
+                                            "range": "[0,10000]",
+                                            "defaultValue": "0"
+                                        }
+                                    },
+                                    {
+                                        "name": "色温值",
+                                        "label": "色温值",
+                                        "type": 0,
+                                        "len": 2,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "色温值",
+                                            "tip": "有效值2700-6500",
+                                            "range": "[2700,6500]",
+                                            "defaultValue": "2700"
+                                        }
+                                    },
+                                    {
+                                        "name": "RGB-R",
+                                        "label": "RGB-R",
+                                        "type": 0,
+                                        "len": 2,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "RGB-R",
+                                            "tip": "RGB-R",
+                                            "range": "[0,255]",
+                                            "defaultValue": "0"
+                                        }
+                                    },
+                                    {
+                                        "name": "RGB-G",
+                                        "label": "RGB-G",
+                                        "type": 0,
+                                        "len": 2,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "RGB-G",
+                                            "tip": "RGB-G",
+                                            "range": "[0,255]",
+                                            "defaultValue": "0"
+                                        }
+                                    },
+                                    {
+                                        "name": "RGB-B",
+                                        "label": "RGB-B",
+                                        "type": 0,
+                                        "len": 2,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "RGB-B",
+                                            "tip": "RGB-B",
+                                            "range": "[0,255]",
+                                            "defaultValue": "0"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "name": "批量状态数据",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 1,
+                "flag": [
+                    {
+                        "name": "OnOff",
+                        "tip": "打开关闭的状态",
+                        "value": {
+                            "type": 1,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "L",
+                        "tip": "亮度",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "T",
+                        "tip": "色温",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "R",
+                        "tip": "红色",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "G",
+                        "tip": "绿色",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "B",
+                        "tip": "蓝色",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "C",
+                        "tip": "冷白色",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "W",
+                        "tip": "暖白色",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不出现",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "出现",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": [
+                    {
+                        "flagName": "OnOff",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 0,
+                                "panelCombo": [
+                                    {
+                                        "text": "关闭",
+                                        "userData": "0"
+                                    },
+                                    {
+                                        "text": "打开",
+                                        "userData": "1"
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "L",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "亮度",
+                                    "tip": "0-10000表示亮度0.00%至100.00%，精度为0.01%",
+                                    "range": "[0,10000]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "T",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "色温",
+                                    "tip": "有效值：2700-6500",
+                                    "range": "[2700,6500]",
+                                    "defaultValue": "2700"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "R",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "红色",
+                                    "tip": "0-10000表示亮度0.00%至100.00%，精度为0.01%",
+                                    "range": "[0,10000]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "G",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "绿色",
+                                    "tip": "0-10000表示亮度0.00%至100.00%，精度为0.01%",
+                                    "range": "[0,10000]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "C",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "冷白色",
+                                    "tip": "0-10000表示亮度0.00%至100.00%，精度为0.01%",
+                                    "range": "[0,10000]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "W",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 1,
+                                "panelEdit": {
+                                    "label": "暖白色",
+                                    "tip": "0-10000表示亮度0.00%至100.00%，精度为0.01%",
+                                    "range": "[0,10000]",
+                                    "defaultValue": "0"
+                                }
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "name": "组号",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "组号",
+                    "label": "组号",
+                    "type": 0,
+                    "len": 2,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "组号",
+                        "tip": "组号",
+                        "range": "[0,65535]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "场景号",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "场景号",
+                    "label": "场景号",
+                    "type": 0,
+                    "len": 2,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "场景号",
+                        "tip": "场景号",
+                        "range": "[0,65535]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        }
+    ]
+}

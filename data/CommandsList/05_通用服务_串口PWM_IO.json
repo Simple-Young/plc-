@@ -1,0 +1,118 @@
+{
+    "test_msgs": [
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询串口配置"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/2/1",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置查询串口配置"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/2/1",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=串口配置'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询PWM参数"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/2/2",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=PWM_NUM'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置PWM参数"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/2/2",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=PWM配置'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "IO查询"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/2/3",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=IO号'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "IO配置"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/2/3",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=IO配置'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        }
+    ]
+}

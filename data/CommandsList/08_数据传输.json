@@ -1,0 +1,80 @@
+{
+    "test_msgs": [
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "单播通讯"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/104/1",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "子网广播"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0.ffffffffffff/104/2",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "全网广播"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0.ffffffffffff/104/3",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "回环测试"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/104/4",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        }
+    ]
+}

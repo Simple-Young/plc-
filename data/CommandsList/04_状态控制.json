@@ -1,0 +1,99 @@
+{
+    "test_msgs": [
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "关灯"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/_off",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "开灯"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/_on",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "读取状态"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/_state",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": "313233343536"
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 2,
+                "testName": "设置状态LT"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/_state",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\灯驱\\普通照明.template?name=状态控制LT'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": "313233343536"
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 2,
+                "testName": "设置状态RGBCW"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/_state",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\灯驱\\普通照明.template?name=状态控制RGBCW'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": "313233343536"
+            }
+        }
+    ]
+}

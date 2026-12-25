@@ -1,0 +1,1295 @@
+{
+    "templates": [
+        {
+            "name": "模块基本信息",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "role",
+                    "label": "角色",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "slave",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "master",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "proto",
+                    "label": "产品类型",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "窄带载波",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "高速载波",
+                            "userData": "2"
+                        },
+                        {
+                            "text": "高速",
+                            "userData": "3"
+                        },
+                        {
+                            "text": "gHLC",
+                            "userData": "4"
+                        },
+                        {
+                            "text": "sHPLC",
+                            "userData": "5"
+                        },
+                        {
+                            "text": "sHPLC",
+                            "userData": "5"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "app_profile",
+                    "label": "应用角色",
+                    "type": 2,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "home",
+                            "userData": "68"
+                        },
+                        {
+                            "text": "industry",
+                            "userData": "69"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "chip_type",
+                    "label": "芯片类型",
+                    "type": 1,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "3460CC",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "34600DE",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "fw_ver",
+                    "label": "fw版本",
+                    "type": 2,
+                    "len": 6,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "fw版本",
+                        "tip": "w_ver[0]版本高位,fw_ver[1]版本低,fw_ver[2]年高位、fw_ver[3]年低,fw_ver[4]表示月份，fw_ver[5]表示日，时间信息按照BCD编码，MSB传输",
+                        "range": "[0,12]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "nwk_ver",
+                    "label": "网络层版本",
+                    "type": 2,
+                    "len": 3,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "网络层版本",
+                        "tip": "表示网络层版本信息,Nxxxx",
+                        "range": "[0,8]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "layer_ver",
+                    "label": "底层版本",
+                    "type": 2,
+                    "len": 2,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "底层版本",
+                        "tip": "表示底层版本信息，xxxx",
+                        "range": "[0,4]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "产品基本信息",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "productPid",
+                    "label": "产品pid",
+                    "type": 3,
+                    "len": 30,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "产品pid",
+                        "tip": "产品pid",
+                        "range": "[0,30]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "reserv",
+                    "label": "预留",
+                    "type": 3,
+                    "len": 200,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "预留",
+                        "tip": "用于客户保存对应的产品信息",
+                        "range": "[0,200]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "载波设置",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "bw",
+                    "label": "带宽",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "3MHz",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "2.2MHz",
+                            "userData": "2"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "rateMode",
+                    "label": "速率模式",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "低速（鲁棒）",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "中速（正常）",
+                            "userData": "2"
+                        },
+                        {
+                            "text": "高速",
+                            "userData": "3"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "txPower",
+                    "label": "tx电平",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "low",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "middle",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "high",
+                            "userData": "2"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "brLevels",
+                    "label": "中继级别",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "中继级别",
+                        "tip": "最小1，最大15，0 = 关闭盲中继转发",
+                        "range": "[0,15]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "didFilter",
+                    "label": "过滤使能",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "不过滤",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "正常过滤",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "reSend",
+                    "label": "重复使能",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "重发关闭",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "重发使能开启",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "节点网络状态",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "mac",
+                    "label": "mac地址",
+                    "type": 2,
+                    "len": 6,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "mac地址",
+                        "tip": "6位的mac地址",
+                        "range": "[0,12]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "statue",
+                    "label": "入网状态",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "节点未入网",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "节点入网",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "串口配置",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "port",
+                    "label": "串口号",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "0",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "1",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "3",
+                            "userData": "2"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "baudrate",
+                    "label": "波特率",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "1200",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "2400",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "4800",
+                            "userData": "2"
+                        },
+                        {
+                            "text": "9600",
+                            "userData": "3"
+                        },
+                        {
+                            "text": "9600",
+                            "userData": "3"
+                        },
+                        {
+                            "text": "19200",
+                            "userData": "4"
+                        },
+                        {
+                            "text": "38400",
+                            "userData": "5"
+                        },
+                        {
+                            "text": "57600",
+                            "userData": "6"
+                        },
+                        {
+                            "text": "115200",
+                            "userData": "7"
+                        },
+                        {
+                            "text": "230400",
+                            "userData": "8"
+                        },
+                        {
+                            "text": "380400",
+                            "userData": "9"
+                        },
+                        {
+                            "text": "460800",
+                            "userData": "10"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "parity",
+                    "label": "校验位",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "无校验",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "奇校验",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "偶校验",
+                            "userData": "2"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "uart_save_flag",
+                    "label": "保存标志",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "不存到flash",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "保存到flash",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "PWM配置",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "pwmPort",
+                    "label": "pwm端口",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "pwm0",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "pwm1",
+                            "userData": "2"
+                        },
+                        {
+                            "text": "pwm2",
+                            "userData": "3"
+                        },
+                        {
+                            "text": "pwm3",
+                            "userData": "4"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "pwmSwitch",
+                    "label": "pwm开关",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "关闭pwm",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "打开pwm",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "pwmPolarity",
+                    "label": "pwm极性",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "默认电平",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "极性电平翻转",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "pwmFreqDivision",
+                    "label": "时钟分频系数",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "时钟分频系数",
+                        "tip": "时钟分频系数，0-255",
+                        "range": "[0,255]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "dutyCycle",
+                    "label": "占空比",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "占空比",
+                        "tip": "占空比，1~100%",
+                        "range": "[0,100]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "frequency",
+                    "label": "频率",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "PWM_100Hz",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "PWM_4KHz",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "PWM_8KHz",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "PWM_16KHz",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "PWM_100KHz",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "IO配置",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "io",
+                    "label": "IO识别号",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "IO识别号",
+                        "tip": "IO识别号，0-255",
+                        "range": "[0,255]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "mode",
+                    "label": "模式",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "管脚为输入状态",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "管脚为输出状态",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "state",
+                    "label": "状态",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "低电平",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "高电平",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "白名单从节点信息",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "mac",
+                    "label": "mac地址",
+                    "type": 2,
+                    "len": 6,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "mac地址",
+                        "tip": "mac地址",
+                        "range": "[0,12]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "phase",
+                    "label": "phase",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "phase",
+                        "tip": "phase",
+                        "range": "[0,255]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "PWM_NUM",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "PWM_Num",
+                    "label": "PWM_Num",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "PWM0",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "PWM1",
+                            "userData": "2"
+                        },
+                        {
+                            "text": "PWM2",
+                            "userData": "3"
+                        },
+                        {
+                            "text": "PWM3",
+                            "userData": "4"
+                        }
+                    ],
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "IO号",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "IO号",
+                    "label": "IO号",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "IO号",
+                        "tip": "1字节,IO号",
+                        "range": "[0,255]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "MAC地址",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "MAC地址",
+                    "label": "MAC地址",
+                    "type": 2,
+                    "len": 6,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "MAC地址",
+                        "tip": "6字节MAC地址",
+                        "range": "[0,12]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "白名单状态",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "白名单状态",
+                    "label": "白名单状态",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "白名单状态",
+                        "tip": "白名单状态",
+                        "range": "[0,255]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "起始索引",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "起始索引",
+                    "label": "起始索引",
+                    "type": 0,
+                    "len": 2,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "起始索引",
+                        "tip": "起始索引",
+                        "range": "[0,65535]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "域配置",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "DID",
+                    "label": "DID",
+                    "type": 0,
+                    "len": 2,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "DID",
+                        "tip": "DID",
+                        "range": "[0,65535]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "短地址",
+                    "label": "短地址",
+                    "type": 0,
+                    "len": 2,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "短地址",
+                        "tip": "NBO格式。0或0xffff表示无效",
+                        "range": "[0,65535]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "节点角色",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "节点角色",
+                    "label": "节点角色",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "从节点",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "主节点",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "路由模式",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "路由模式",
+                    "label": "路由模式",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "直通（无中继）",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "源路由",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "盲中继",
+                            "userData": "2"
+                        },
+                        {
+                            "text": "自动",
+                            "userData": "3"
+                        }
+                    ],
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "节点路由信息",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "MacAddress",
+                    "label": "节点MAC地址",
+                    "type": 2,
+                    "len": 6,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "节点MAC地址",
+                        "tip": "节点MAC地址",
+                        "range": "[0,12]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "parentShortAddress",
+                    "label": "父节点短地址列表",
+                    "type": 2,
+                    "len": 6,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "节点MAC地址",
+                        "tip": "节点MAC地址",
+                        "range": "[0,12]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "layerNum",
+                    "label": "层级数",
+                    "type": 0,
+                    "len": 2,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "层级数",
+                        "tip": "层级数",
+                        "range": "[0,65535]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "activeFlag",
+                    "label": "更新标志",
+                    "type": 0,
+                    "len": 2,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "离线",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "在线",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "Phase",
+                    "label": "相位",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "A相",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "B相",
+                            "userData": "1"
+                        },
+                        {
+                            "text": "C相",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "heartCount",
+                    "label": "心跳计数值",
+                    "type": 0,
+                    "len": 2,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "心跳计数值",
+                        "tip": "心跳计数值",
+                        "range": "[0,65535]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "心跳信息",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "role",
+                    "label": "角色信息",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "从节点",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "主节点",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "heartEnableFlag",
+                    "label": "心跳使能",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "关闭心跳",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "开启心跳",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                },
+                {
+                    "name": "heartBeatPeriod",
+                    "label": "心跳周期",
+                    "type": 0,
+                    "len": 2,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "心跳周期",
+                        "tip": "心跳周期（min），心跳周期为0时表示关闭心跳",
+                        "range": "[0,65535]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "heartBeatThreshold",
+                    "label": "心跳阈值",
+                    "type": 0,
+                    "len": 2,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "心跳阈值",
+                        "tip": "心跳阈值,主节点根据该值确定，判断节点是否离线",
+                        "range": "[0,65535]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "节点心跳信息",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "mac",
+                    "label": "节点地址",
+                    "type": 2,
+                    "len": 6,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "节点地址",
+                        "tip": "节点地址",
+                        "range": "[0,12]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                },
+                {
+                    "name": "heartBeatFlag",
+                    "label": "心跳标记",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "节点在线",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "节点离线",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "测试标记",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "testFlag",
+                    "label": "测试标记",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "未通过测试",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "通过测试",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "数据传输模式",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "dataTransmissionMode",
+                    "label": "数据传输模式",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 0,
+                    "panelCombo": [
+                        {
+                            "text": "透传传输",
+                            "userData": "0"
+                        },
+                        {
+                            "text": "UAPPS协议传输",
+                            "userData": "1"
+                        }
+                    ],
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "网络竞争延时",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "延时",
+                    "label": "延时",
+                    "type": 0,
+                    "len": 1,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 1,
+                    "panelEdit": {
+                        "label": "延时",
+                        "tip": "0-无延时 1-200ms延时",
+                        "range": "[0,200]",
+                        "defaultValue": "0"
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        },
+        {
+            "name": "动态MAC列表",
+            "type": 1,
+            "struct": [
+                {
+                    "name": "MAC列表",
+                    "label": "MAC列表",
+                    "type": 0,
+                    "len": 0,
+                    "LenUnit": 1,
+                    "endian": 0,
+                    "panelType": 3,
+                    "panelDynamics": {
+                        "name": "mac_list",
+                        "label": "6×N字节MAC地址",
+                        "type": 2,
+                        "LenUnit": 1,
+                        "len": 6,
+                        "endian": 0,
+                        "panelType": 1,
+                        "panelEdit": {
+                            "label": "MAC地址",
+                            "tip": "6×N字节MAC地址",
+                            "range": "[12,12]",
+                            "defaultValue": "0"
+                        }
+                    },
+                    "stuct": "[]"
+                }
+            ]
+        }
+    ]
+}

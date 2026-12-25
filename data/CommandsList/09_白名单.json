@@ -1,0 +1,137 @@
+{
+    "test_msgs": [
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询白名单状态"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/5/0",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置白名单状态"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/5/0",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=白名单状态'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "向主节点添加从节点"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/5/1",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=动态MAC列表'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "指示主节点删除多个从节点"
+            },
+            "req_msg": {
+                "msgType": "delete.con",
+                "rsl": "@0._noda/5/2",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=动态MAC列表'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "指示主节点清空全部从节点"
+            },
+            "req_msg": {
+                "msgType": "delete.con",
+                "rsl": "@0._noda/5/3",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=动态MAC列表'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "从主节点读取白名单列表"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/5/4",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=起始索引'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询白单未入网节点"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/5/5",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        }
+    ]
+}

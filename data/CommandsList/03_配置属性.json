@@ -1,0 +1,42 @@
+{
+    "test_msgs": [
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 2,
+                "testName": "读取配置属性"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/_config",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 2,
+                "testName": "设置配置属性"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/_config",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\灯驱\\普通照明.template?name=基本属性'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": "313233343536"
+            }
+        }
+    ]
+}

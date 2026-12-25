@@ -1,0 +1,80 @@
+{
+    "test_msgs": [
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "对象加入组指定的组"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/g/_join",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\灯驱\\普通照明.template?name=组号'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "对象退出组指定的组"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/g/_quit",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\灯驱\\普通照明.template?name=组号'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "所加入的组列表"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/g/_list",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "删除组号"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/g/_del",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\灯驱\\普通照明.template?name=组号'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        }
+    ]
+}

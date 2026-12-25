@@ -1,0 +1,380 @@
+{
+    "templates": [
+        {
+            "name": "复位操作",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 0,
+                "flag": [
+                    {
+                        "name": "did",
+                        "tip": "did信息",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "保留",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "檫除",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "rtb",
+                        "tip": "路由表信息",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "保留",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "檫除",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "plc",
+                        "tip": "plc参数信息",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "保留",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "檫除",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "app",
+                        "tip": "产品应用数据信息",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "保留",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "檫除",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "scn",
+                        "tip": "场景信息",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "保留",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "檫除",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "grp",
+                        "tip": "群组信息",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "保留",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "檫除",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": []
+            }
+        },
+        {
+            "name": "搜索参数数据",
+            "type": 0,
+            "variable": {
+                "ver": 0,
+                "type": 1,
+                "flag": [
+                    {
+                        "name": "n",
+                        "tip": "返回节点信息使能",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不返回",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "返回",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "fw",
+                        "tip": "返回版本信息使能",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不返回",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "返回",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "p",
+                        "tip": "返回产品信息使能",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不返回",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "返回",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "ae",
+                        "tip": "返回产品AE信息使能",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不返回",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "返回",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "wgt",
+                        "tip": "返回产品wiget信息使能",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不返回",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "返回",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "trg",
+                        "tip": "对于输入类型的设备端，开启触发反馈使能",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不返回",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "返回",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "pot",
+                        "tip": "仅在规定时间内上电的产品响应搜索",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不返回",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "返回",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "rdm",
+                        "tip": "设备响应搜索帧的随机延时范围",
+                        "value": {
+                            "type": 0,
+                            "len": 1,
+                            "lenUnit": 0,
+                            "panelType": 0,
+                            "panelCombo": [
+                                {
+                                    "text": "不返回",
+                                    "userData": "0"
+                                },
+                                {
+                                    "text": "返回",
+                                    "userData": "1"
+                                }
+                            ]
+                        }
+                    }
+                ],
+                "data": [
+                    {
+                        "flagName": "pot",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 2,
+                                "lenUnit": 1,
+                                "panelType": 2,
+                                "panelContainer": [
+                                    {
+                                        "name": "start_time",
+                                        "label": "起始时刻",
+                                        "type": 0,
+                                        "len": 1,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "起始时刻",
+                                            "tip": "时间单位为分钟",
+                                            "range": "[0,255]",
+                                            "defaultValue": "0"
+                                        }
+                                    },
+                                    {
+                                        "name": "end_time",
+                                        "label": "结束时刻",
+                                        "type": 0,
+                                        "len": 1,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "结束时刻",
+                                            "tip": "时间单位为分钟",
+                                            "range": "[0,255]",
+                                            "defaultValue": "0"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "flagName": "rdm",
+                        "flagValue": "1",
+                        "values": [
+                            {
+                                "type": 0,
+                                "len": 1,
+                                "lenUnit": 1,
+                                "panelType": 2,
+                                "panelContainer": [
+                                    {
+                                        "name": "delay_range",
+                                        "label": "延时范围",
+                                        "type": 0,
+                                        "len": 1,
+                                        "LenUnit": 1,
+                                        "endian": 0,
+                                        "panelType": 1,
+                                        "panelEdit": {
+                                            "label": "延时范围",
+                                            "tip": "设备响应搜索帧的随机延时范围,时间单位为秒",
+                                            "range": "[0,255]",
+                                            "defaultValue": "0"
+                                        }
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

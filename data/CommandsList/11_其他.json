@@ -1,0 +1,156 @@
+{
+    "test_msgs": [
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询域配置"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/3/1",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置域配置"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/3/1",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=域配置'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询载波设置"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/3/2",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "载波设置"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/3/2",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=载波设置'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询测试标记"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/3/3",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置测试标记"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/3/2",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=测试标记'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询数据传输模式"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/3/4",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置数据传输模式"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/3/4",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=数据传输模式'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        }
+    ]
+}

@@ -1,0 +1,99 @@
+{
+    "test_msgs": [
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询节点基本信息"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/1",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "查询MAC地址"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/2",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置MAC地址"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/2",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=MAC地址'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "读取设备基本信息"
+            },
+            "req_msg": {
+                "msgType": "get.con",
+                "rsl": "@0._noda/3",
+                "dataType": "octets",
+                "data": ""
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        },
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "设置设备基本信息"
+            },
+            "req_msg": {
+                "msgType": "put.con",
+                "rsl": "@0._noda/3",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\通用服务\\通用服务.template?name=产品基本信息'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        }
+    ]
+}

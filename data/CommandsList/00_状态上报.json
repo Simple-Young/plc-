@@ -1,0 +1,23 @@
+{
+    "test_msgs": [
+        {
+            "ctrl_para": {
+                "send_interval": 300,
+                "ack_timeout": 5000,
+                "maxRetries": 1,
+                "repeat_num": 1,
+                "testName": "状态上报"
+            },
+            "req_msg": {
+                "msgType": "post.con",
+                "rsl": "@0._noda/_state",
+                "dataType": "octets",
+                "data": "template='file=PayloadTemplate\\灯驱\\普通照明.template?name=批量状态数据'"
+            },
+            "ack_msg": {
+                "dataType": "octets",
+                "data": ""
+            }
+        }
+    ]
+}
